@@ -1,0 +1,34 @@
+openapi: 3.1.0
+info:
+  title: Adaptive Learning MVP API
+  version: 0.1.0
+paths:
+  /api/health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: OK
+  /api/frameworks:
+    get:
+      summary: List frameworks
+      responses:
+        '200': { description: OK }
+    post:
+      summary: Create framework
+      responses:
+        '200': { description: Created }
+  /api/skills:
+    get:
+      summary: List skills
+      responses: { '200': { description: OK } }
+    post:
+      summary: Create skill
+      responses: { '200': { description: Created } }
+  /api/skill-edges:
+    get:
+      summary: List skill edges
+      responses: { '200': { description: OK } }
+    post:
+      summary: Create skill edge
+      responses: { '200': { description: Created } }
