@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+backend/.pytest_cache/
+backend/adaptive_learning.db
+node_modules/
+.next/
